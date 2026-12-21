@@ -1,4 +1,4 @@
-# GymStats - 🚧 Work in Progress
+# GymStats — ⏸️ Paused prototype
 
 Management software for small gyms: member tracking, QR check-in, and a public landing page, sharing one backend.
 
@@ -10,7 +10,7 @@ Link: https://tiagorivero-gymstats.netlify.app/
 **Frontend:** React + Vite + TypeScript, TanStack Query, React Hook Form + Zod, Tailwind (token-based theming)
 **Deploy:** Vercel
 
-## Progress (v0, currently on step 6/10)
+Status: paused at step 6/10 to focus on projects with real clients.
 
 ### Pendiente
 
